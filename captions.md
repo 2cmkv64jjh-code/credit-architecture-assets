@@ -407,3 +407,153 @@ Save this for January 1, and comment your 2027 credit goal below.
 Save this and follow for one blueprint a day.
 
 #credit #newyeargoals #creditbuilding #creditscore #2027goals #personalfinance #financialliteracy
+
+
+# Days 43-56 (Blueprint Vol. 03, hard hat design)
+
+## Day 43 (6 slides)
+Your credit report is free. Every week. 📄
+
+AnnualCreditReport.com is the only site authorized by law for your free reports, and Equifax, Experian and TransUnion each give you one every week. Checking your own report never hurts your score.
+
+Scan for accounts you don't recognize, wrong late payments and inquiries you didn't make.
+
+Save this and follow for one blueprint a day.
+
+#credit #creditreport #freecreditreport #creditbuilding #identitytheft #personalfinance #financialliteracy
+
+## Day 44 (6 slides)
+Why your scores don't match. 🎯
+
+Different scoring models, different bureaus and different days can all give you a different number. Lenders choose which score they pull. Watch the trend over months, not one number.
+
+Save this and follow for one blueprint a day.
+
+#credit #creditscore #fico #vantagescore #creditbuilding #personalfinance #financialliteracy
+
+## Day 45 (6 slides)
+5 credit myths to leave in 2026. 🧨
+
+Checking your own score doesn't hurt it. Carrying a balance doesn't help. Income isn't in your score. Closing old cards can backfire. And a paid collection can still show up.
+
+Which one did you believe? Comment below.
+
+Save this and follow for one blueprint a day.
+
+#credit #creditmyths #creditscore #newyear #creditbuilding #personalfinance #financialliteracy
+
+## Day 46 (6 slides)
+Avalanche vs. snowball. ❄️
+
+Avalanche: extra money goes to the highest APR first, which usually saves the most interest. Snowball: extra money goes to the smallest balance first, for quicker wins. The best plan is the one you'll stick with.
+
+Educational content, not financial advice.
+
+Save this and follow for one blueprint a day.
+
+#credit #debtfree #debtsnowball #debtavalanche #budgeting #personalfinance #financialliteracy
+
+## Day 47 (6 slides)
+"No interest if paid in full" is a trap. 🪤
+
+With deferred interest, if you don't pay the whole promo balance by the deadline, interest can be charged all the way back to the purchase date. A true 0% intro APR works differently.
+
+Read the fine print, and plan to pay it off a month early.
+
+Save this and follow for one blueprint a day.
+
+#credit #deferredinterest #storecards #creditcards #moneytips #personalfinance #financialliteracy
+
+## Day 48 (6 slides)
+Your income isn't in your score. 💵
+
+Credit reports don't list income, so scores can't use it. But lenders still look at your income and your debt-to-income ratio when they decide on approvals, limits and rates.
+
+Example: $1,500 in monthly debt ÷ $5,000 gross monthly income = 30% DTI.
+
+Save this and follow for one blueprint a day.
+
+#credit #creditscore #debttoincome #dti #lending #personalfinance #financialliteracy
+
+## Day 49 (6 slides)
+Marriage doesn't merge credit. 💍
+
+You each keep your own credit reports and scores. Joint accounts typically show up on both reports, good payments and bad. Talk credit before you combine accounts.
+
+Save this and follow for one blueprint a day.
+
+#credit #marriage #couplesfinance #jointaccount #creditscore #personalfinance #financialliteracy
+
+## Day 50 (6 slides)
+Charge-off vs. collection. 🚚
+
+A charge-off means the lender wrote the debt off as a loss, often after about 180 days of missed card payments. You still owe it. The debt may then go to, or be sold to, a collection agency.
+
+Educational content, not legal advice.
+
+Save this and follow for one blueprint a day.
+
+#credit #chargeoff #collections #creditrepair #creditreport #personalfinance #financialliteracy
+
+## Day 51 (6 slides)
+Identity stolen? Do this first. 🔒
+
+1. Call the fraud department where the fraud happened.
+2. Place a free fraud alert with one bureau.
+3. Report it at IdentityTheft.gov to get a recovery plan.
+4. Consider a credit freeze at each bureau.
+
+The FTC will never tell you to move your money to protect it.
+
+Save this and follow for one blueprint a day.
+
+#credit #identitytheft #fraudalert #creditfreeze #scamalert #personalfinance #financialliteracy
+
+## Day 52 (6 slides)
+Graduate your secured card. 🎓
+
+Some issuers upgrade secured cards to unsecured and return your deposit after a stretch of on-time payments. Pay on time, keep balances low, and ask your issuer if and when they review for graduation.
+
+Save this and follow for one blueprint a day.
+
+#credit #securedcard #creditbuilding #firstcreditcard #creditscore #personalfinance #financialliteracy
+
+## Day 53 (6 slides)
+Buying a home? Don't do this. 🏠
+
+Until closing, avoid new cards or loans, financing a car or furniture, missed payments, high card balances and co-signing. Lenders may check your credit again before closing.
+
+Ask your loan officer before any big purchase.
+
+Save this and follow for one blueprint a day.
+
+#credit #mortgage #homebuying #firsttimehomebuyer #creditscore #personalfinance #financialliteracy
+
+## Day 54 (6 slides)
+Business card? You're still on the hook. 🏢
+
+Many small-business cards require a personal guarantee, so if the business can't pay, you can. Applying usually checks your personal credit, and some issuers report business card activity to your personal reports.
+
+Educational content, not legal or financial advice.
+
+Save this and follow for one blueprint a day.
+
+#credit #businesscredit #smallbusiness #entrepreneur #creditcards #personalfinance #financialliteracy
+
+## Day 55 (6 slides)
+How many credit cards should you have? 💳
+
+There's no magic number. Scores care most about on-time payments and low utilization. More cards can mean more available credit, but also more to track. Only add what you can manage.
+
+Save this and follow for one blueprint a day.
+
+#credit #creditcards #creditscore #creditbuilding #moneytips #personalfinance #financialliteracy
+
+## Day 56 (6 slides)
+Is your annual fee worth it? 🧮
+
+Add up only the rewards and perks you'd actually use, then compare with the fee. $95 fee vs. $80 in extra rewards means you're down $15. If the math fails, ask about a retention offer or a product change before closing.
+
+Save this and follow for one blueprint a day.
+
+#credit #creditcards #annualfee #rewards #moneytips #personalfinance #financialliteracy
