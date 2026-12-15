@@ -258,3 +258,152 @@ Save this and follow for one blueprint a day.
 
 #credit #creditbuilding #creditscore #creditreport #personalfinance #financialliteracy #moneytips
 
+
+
+# Days 29-42 (Blueprint Vol. 02, isometric design)
+
+## Day 29 - Credit age (6 slides)
+Your oldest account is your cornerstone. 🧱
+
+Scoring models look at your oldest account, your newest, and the average across all of them. Every new account pulls that average down, so space out applications and keep old no-fee cards active.
+
+Save this and follow for one blueprint a day.
+
+#credit #creditage #creditscore #creditbuilding #personalfinance #financialliteracy #moneytips
+
+## Day 30 - Utilization, two ways (6 slides)
+Utilization is two numbers, not one. 💧
+
+Scoring models can look at your overall ratio and at each card on its own. One maxed-out card can still weigh on you even when the total looks fine. Lower usually scores better, and 30% is a ceiling, not a target.
+
+Save this and follow for one blueprint a day.
+
+#credit #creditutilization #creditscore #creditcards #creditbuilding #personalfinance #financialliteracy
+
+## Day 31 - The minimum payment trap (6 slides)
+The minimum payment trap. 🪜
+
+Paying only the minimum on $2,000 at 24% APR can take about 12 years and roughly $2,887 in interest. Paying $200 a month clears it in about a year for roughly $254. Same debt, very different finish lines.
+
+Example assumes minimum = interest + 1% of the balance with a $25 floor. Your card's formula may differ. Educational content, not financial advice.
+
+Save this and follow for one blueprint a day.
+
+#credit #minimumpayment #creditcards #debtfree #creditbuilding #personalfinance #financialliteracy
+
+## Day 32 - Cash advances (6 slides)
+Cash advance: the expensive button. 🏧
+
+It usually comes with an up-front fee, often a higher APR, and no grace period, so interest typically starts the day you take the cash. Convenience checks from your card often work the same way.
+
+Check your card agreement for exact terms. Educational content, not financial advice.
+
+Save this and follow for one blueprint a day.
+
+#credit #cashadvance #creditcards #fees #creditbuilding #personalfinance #financialliteracy
+
+## Day 33 - Late payment timeline (6 slides)
+When a late payment actually hits. ⏰
+
+A payment a few days late can cost you a fee, but lenders typically don't report it to the bureaus until it's 30 days past due. Once reported, it can stay up to seven years, though its weight usually fades with time.
+
+Missed one? Pay before day 30 and call your lender.
+
+Save this and follow for one blueprint a day.
+
+#credit #latepayment #creditscore #paymenthistory #creditbuilding #personalfinance #financialliteracy
+
+## Day 34 - Prequalified vs approved (6 slides)
+Prequalified is not approved. 🚪
+
+Prequalification usually uses a soft inquiry and gives you an estimate. A full application usually triggers a hard inquiry, and that's when the lender makes the real decision. Read the button before you click.
+
+Save this and follow for one blueprint a day.
+
+#credit #prequalified #hardinquiry #softinquiry #creditscore #personalfinance #financialliteracy
+
+## Day 35 - The rate-shopping window (6 slides)
+The rate-shopping window. 🪟
+
+Shopping for a mortgage, auto or student loan? Several inquiries for the same loan type inside a short window are usually scored as one. Older FICO versions and VantageScore use 14 days, newer FICO versions use 45. Credit cards don't get this treatment.
+
+Stay inside 14 days to be safe.
+
+Save this and follow for one blueprint a day.
+
+#credit #rateshopping #mortgage #autoloan #hardinquiry #personalfinance #financialliteracy
+
+## Day 36 - Cosigning (6 slides)
+Cosigning means you owe it. 🤝
+
+If the borrower stops paying, the lender can come to you for the full amount, and the loan typically appears on your credit report too. That's very different from being an authorized user.
+
+Only cosign an amount you could afford to pay yourself. Educational content, not legal or financial advice.
+
+Save this and follow for one blueprint a day.
+
+#credit #cosigning #cosigner #authorizeduser #creditbuilding #personalfinance #financialliteracy
+
+## Day 37 - Product change vs closing (6 slides)
+Don't close it. Change it. 🏗️
+
+A product change switches your card to another card from the same issuer, often a no-annual-fee version, usually without a new application. The account typically stays, so its age and limit keep working for you.
+
+Not every issuer offers every switch, so ask before you cancel.
+
+Save this and follow for one blueprint a day.
+
+#credit #productchange #creditcards #annualfee #creditscore #personalfinance #financialliteracy
+
+## Day 38 - Balance transfers (6 slides)
+Balance transfers, explained. 🏗️
+
+Move high-interest debt to a card with an intro APR. Expect a transfer fee, often 3-5%. Then divide the total by the promo months: $3,090 over 15 months is about $206 a month.
+
+Promo terms vary, so read the offer. Educational content, not financial advice.
+
+Save this and follow for one blueprint a day.
+
+#credit #balancetransfer #debtfree #creditcards #0apr #personalfinance #financialliteracy
+
+## Day 39 - Paid collections (6 slides)
+Paid a collection? Here's what changes. 🧱
+
+A collection can stay on your report up to seven years from the original delinquency, even when paid. Newer models like FICO 9 and 10 and VantageScore 3.0 and 4.0 ignore paid collections, but many lenders still use FICO 8, where it can still count.
+
+Get any agreement in writing before you pay. Educational content, not legal advice.
+
+Save this and follow for one blueprint a day.
+
+#credit #collections #creditrepair #creditscore #creditreport #personalfinance #financialliteracy
+
+## Day 40 - Credit repair red flags (6 slides)
+Credit repair red flags. 🚩
+
+Walk away if a company wants payment before doing any work, promises to remove accurate negative info, tells you not to contact the bureaus, or offers a "new credit identity." You can dispute real errors yourself, for free.
+
+Educational content, not legal advice.
+
+Save this and follow for one blueprint a day.
+
+#credit #creditrepair #scamalert #consumerrights #creditreport #personalfinance #financialliteracy
+
+## Day 41 - Rent and utilities (6 slides)
+Can rent build credit? 🏠
+
+Sometimes. It has to be reported to the bureaus, and the score the lender uses has to count it. Newer FICO and VantageScore models can, but many lenders still use older versions. Some reporting services charge a fee, so compare before you sign up.
+
+Save this and follow for one blueprint a day.
+
+#credit #rentreporting #creditbuilding #thincredit #creditscore #personalfinance #financialliteracy
+
+## Day 42 - Your 2027 credit blueprint (6 slides)
+Your 2027 credit blueprint. 📐
+
+Days 1-30: pull your reports, dispute errors, turn on autopay. Days 31-60: pay down balances before statements close. Days 61-90: check your progress and protect it.
+
+Save this for January 1, and comment your 2027 credit goal below.
+
+Save this and follow for one blueprint a day.
+
+#credit #newyeargoals #creditbuilding #creditscore #2027goals #personalfinance #financialliteracy
