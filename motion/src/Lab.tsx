@@ -116,7 +116,7 @@ const Clock: React.FC<{ from: number; to: number; note: string }> = ({ from, to,
       </svg>
       <div style={{ flex: 1 }}>
         <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 30, color: TEAL }}>OK WINDOW</div>
-        <div style={{ fontFamily: DISPLAY, fontSize: 92, color: INK, lineHeight: 1 }}>8 AM–9 PM</div>
+        <div style={{ fontFamily: DISPLAY, fontSize: 66, whiteSpace: "nowrap", color: INK, lineHeight: 1.1 }}>8 AM to 9 PM</div>
         <div style={{ fontFamily: BODY, fontWeight: 500, fontSize: 32, color: INK, marginTop: 18, lineHeight: 1.3 }}>{note}</div>
       </div>
     </div>
@@ -126,9 +126,9 @@ const Clock: React.FC<{ from: number; to: number; note: string }> = ({ from, to,
 const Compare: React.FC<{ b: Extract<Block, { kind: "compare" }> }> = ({ b }) => (
   <div style={{ display: "flex", gap: 28 }}>
     {[b.left, b.right].map((s, i) => (
-      <div key={i} style={{ flex: 1, minWidth: 0, background: i ? ORANGE : INK, borderRadius: 28, padding: "40px 34px", color: PAPER }}>
+      <div key={i} style={{ flex: 1, minWidth: 0, background: i ? ORANGE : INK, borderRadius: 28, padding: "34px 28px", color: PAPER }}>
         <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 28, letterSpacing: 2, textTransform: "uppercase", opacity: 0.9 }}>{s.title}</div>
-        <div style={{ fontFamily: DISPLAY, fontSize: s.big.length > 6 ? 96 : 140, lineHeight: 1.05, margin: "18px 0" }}>{s.big}</div>
+        <div style={{ fontFamily: DISPLAY, fontSize: s.big.length > 6 ? 92 : 140, lineHeight: 1.05, margin: "18px 0" }}>{s.big}</div>
         <div style={{ fontFamily: BODY, fontWeight: 500, fontSize: 32, lineHeight: 1.3 }}>{s.sub}</div>
       </div>
     ))}
@@ -138,7 +138,7 @@ const Compare: React.FC<{ b: Extract<Block, { kind: "compare" }> }> = ({ b }) =>
 const Stat: React.FC<{ big: string; unit?: string; line: string; calendar?: boolean }> = ({ big, unit, line, calendar }) => (
   <div style={{ display: "flex", alignItems: "center", gap: 44 }}>
     <div style={{
-      background: INK, borderRadius: 32, padding: calendar ? "0 0 28px" : "28px 44px", minWidth: 380, textAlign: "center", overflow: "hidden",
+      background: INK, borderRadius: 32, padding: calendar ? "0 0 28px" : "28px 30px", minWidth: 340, textAlign: "center", overflow: "hidden",
     }}>
       {calendar && <div style={{ background: ORANGE, color: PAPER, fontFamily: MONO, fontWeight: 700, fontSize: 34, padding: "16px 0", letterSpacing: 4 }}>2027</div>}
       <div style={{ fontFamily: DISPLAY, fontSize: big.length > 3 ? 150 : 230, color: calendar ? PAPER : ORANGE, lineHeight: 1.05 }}>{big}</div>
@@ -161,33 +161,39 @@ const BlockView: React.FC<{ b: Block }> = ({ b }) => {
   }
 };
 
-export const LabComp: React.FC<{ post: LabPost; total: number }> = ({ post, total }) => (
-  <AbsoluteFill style={{ background: PAPER }}>
-    <Grid />
-    <div style={{ position: "absolute", left: PAD, right: PAD, top: 70, display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-      <div style={{ display: "flex", alignItems: "center", gap: 14, fontFamily: MONO, fontWeight: 700, fontSize: 26, letterSpacing: 3, color: INK }}>
-        <div style={{ width: 22, height: 22, borderRadius: 11, background: ORANGE }} />THE CREDIT LAB
+// Bold poster layout: loud background, headline as the hero, data in a white card.
+const THEMES = [
+  { bg: "#FF5A1F", fg: "#121212", hot: "#121212", hotFg: "#FFD23F" },
+  { bg: "#2E4BFF", fg: "#FFFFFF", hot: "#FFD23F", hotFg: "#121212" },
+  { bg: "#FFD23F", fg: "#121212", hot: "#121212", hotFg: "#FFFFFF" },
+  { bg: "#0F8B7E", fg: "#FFFFFF", hot: "#FFD23F", hotFg: "#121212" },
+  { bg: "#121212", fg: "#FFFFFF", hot: "#FF5A1F", hotFg: "#121212" },
+];
+export const LabComp: React.FC<{ post: LabPost; total: number }> = ({ post }) => {
+  const t = THEMES[post.n % THEMES.length];
+  const lines = (post.hook ?? post.title).split("\n");
+  const longest = Math.max(...lines.map((l) => l.length));
+  const size = Math.min(post.n === 24 ? 140 : 196, 930 / (longest * 0.45));
+  return (
+    <AbsoluteFill style={{ background: t.bg, padding: "56px 64px 50px", display: "flex", flexDirection: "column" }}>
+      <div style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(rgba(0,0,0,0.13) 2.4px, transparent 3px)", backgroundSize: "30px 30px" }} />
+      <div style={{ position: "relative", display: "flex", justifyContent: "space-between", fontFamily: MONO, fontWeight: 700, fontSize: 28, letterSpacing: 2, color: t.fg }}>
+        <span>THE CREDIT LAB</span><span>{post.tag}</span>
       </div>
-      <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 26, letterSpacing: 3, color: INK }}>
-        NO. {String(post.n).padStart(2, "0")}/{total}
+      <div style={{ position: "relative", marginTop: 34, fontFamily: DISPLAY, fontSize: size, lineHeight: 1.12, textTransform: "uppercase", whiteSpace: "nowrap", color: t.fg }}>
+        {lines.map((l, i) => {
+          const hot = i === lines.length - 1;
+          return <div key={i}><span style={{ display: "inline-block", background: hot ? t.hot : "transparent", color: hot ? t.hotFg : t.fg, padding: hot ? "0 20px" : 0, marginLeft: hot ? -6 : 0, marginTop: hot ? 10 : 0, rotate: hot ? "-1.5deg" : "0deg" }}>{l}</span></div>;
+        })}
       </div>
-    </div>
-    <div style={{ position: "absolute", left: PAD, top: 150 }}>
-      <span style={{ fontFamily: MONO, fontWeight: 700, fontSize: 26, letterSpacing: 3, color: PAPER, background: TEAL, padding: "10px 20px", borderRadius: 10 }}>{post.tag}</span>
-    </div>
-    <div style={{ position: "absolute", left: PAD, right: PAD, top: 220, fontFamily: DISPLAY, fontSize: 118, lineHeight: 1.0, color: INK, whiteSpace: "pre-line", textTransform: "uppercase" }}>
-      {post.title}
-    </div>
-    <div style={{ position: "absolute", left: PAD, right: PAD, top: 500, height: 560, display: "flex", flexDirection: "column", justifyContent: "center" }}>
-      <BlockView b={post.block} />
-    </div>
-    <div style={{ position: "absolute", left: PAD, right: PAD, top: 1090, display: "flex", gap: 20, alignItems: "flex-start" }}>
-      <div style={{ width: 10, alignSelf: "stretch", background: ORANGE, borderRadius: 5 }} />
-      <div style={{ fontFamily: BODY, fontWeight: 800, fontSize: 36, color: INK, lineHeight: 1.3 }}>{post.takeaway}</div>
-    </div>
-    <div style={{ position: "absolute", left: PAD, right: PAD, bottom: 56, display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 30 }}>
-      <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 20, color: "rgba(21,34,56,0.6)", maxWidth: 640, lineHeight: 1.4 }}>{post.source}</div>
-      <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 24, color: INK, whiteSpace: "nowrap" }}>@credit_architecture</div>
-    </div>
-  </AbsoluteFill>
-);
+      <div style={{ position: "relative", flex: 1, margin: "44px 14px 40px 0", background: PAPER, border: "6px solid #121212", borderRadius: 28, boxShadow: `14px 14px 0 ${t.bg === "#121212" ? "#FF5A1F" : "#121212"}`,
+        padding: "34px 44px", display: "flex", flexDirection: "column", justifyContent: "center" }}>
+        <BlockView b={post.block} />
+      </div>
+      <div style={{ position: "relative", fontFamily: BODY, fontWeight: 800, fontSize: 42, lineHeight: 1.25, color: t.fg }}>{post.takeaway}</div>
+      <div style={{ position: "relative", marginTop: 26, display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 30, fontFamily: BODY, fontSize: 26, color: t.fg }}>
+        <span style={{ fontWeight: 500, lineHeight: 1.3 }}>{post.source}</span><span style={{ fontWeight: 800, whiteSpace: "nowrap" }}>@credit_architecture</span>
+      </div>
+    </AbsoluteFill>
+  );
+};
