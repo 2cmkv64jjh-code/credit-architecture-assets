@@ -557,3 +557,227 @@ Add up only the rewards and perks you'd actually use, then compare with the fee.
 Save this and follow for one blueprint a day.
 
 #credit #creditcards #annualfee #rewards #moneytips #personalfinance #financialliteracy
+
+# Tiny Architects: captions for 14 Reels
+
+Scheduled daily at 10:00 AM ET, Dec 25 2026 to Jan 7 2027.
+
+## Fri Dec 25: Card 90 Percent Full (video 02)
+
+This card is 90% full 🚰
+
+That's $900 owed on a $1,000 limit. High balances compared with your limits can pull a score down, even if you always pay on time.
+
+Drain it below 30%. Lower is even better.
+
+Quick math: limit x 0.30. On a $1,000 limit, that's $300.
+
+What's 30% of your limit? Save this so you remember it.
+
+#credit #creditutilization #creditscore #creditcards #creditbuilding #moneytips #financialliteracy
+
+## Sat Dec 26: Store Card Claw (video 10)
+
+"Save 20% today with our card!" 🕹️
+
+Check the fine print first. The CFPB found that 90% of retail cards had a maximum APR above 30%.
+
+20% off a $100 purchase saves you $20. Carry balances on that card at 30%+ and the interest can eat the savings.
+
+Before you say yes at the register:
+
+1. Ask for the APR
+2. Know that applying can mean a hard inquiry
+3. Only open it if you'd pay it in full
+
+Tag your shopping buddy.
+
+#storecards #creditcards #apr #credit #shoppingtips #moneytips #financialliteracy
+
+## Sun Dec 27: Boulder Still Owe 5000 (video 03)
+
+Pay $100 a month. Still owe $5,000. 🪨
+
+At 24% APR, a $5,000 balance costs about $100 a month in interest. So a $100 payment only covers the interest.
+
+Pay $200 instead and it's gone in about 3 years.
+
+Example only: fixed payments, no new charges.
+
+Check the "minimum payment warning" on your statement. It shows how long your own card would take.
+
+Send this to someone pushing the boulder.
+
+#credit #creditcarddebt #debtfree #debtpayoff #apr #personalfinance #financialliteracy
+
+## Mon Dec 28: Book GHOST (video 11)
+
+Your address is for sale 👻
+
+People-search sites can list your address, phone number, relatives and age. You can ask them to take it down.
+
+GHOST: The Complete Guide to Disappearing in Plain Sight walks you through it. 30 chapters, each with a checklist, plus an opt-out directory for 58 data brokers and people-search sites.
+
+Search "Gabriel Forehand" on Amazon. Paperback and Kindle.
+
+Send this to someone who keeps getting spam calls.
+
+Educational, not legal advice.
+
+#privacy #dataprivacy #identitytheft #onlineprivacy #databrokers #newbook #booktok
+
+## Tue Dec 29: Statement Day Camera (video 04)
+
+Once a month, your card gets photographed 📸
+
+Card issuers usually report your balance to the credit bureaus around the end of your billing cycle. That's the number scores tend to see, even if you pay in full later.
+
+So make a payment a few days before your statement closes.
+
+Your closing date isn't your due date. Look for "statement closing date" in your card's app.
+
+Save this and set a reminder.
+
+#credit #creditcards #creditutilization #creditscore #creditbuilding #moneytips #financialliteracy
+
+## Wed Dec 30: Launch 2027 (video 01)
+
+Launch 2027 with better credit 🚀
+
+3 preflight checks before midnight on the 31st:
+
+1. Pull all three reports, free, at AnnualCreditReport.com
+2. Turn on autopay for at least the minimum on every account
+3. Get each card under 30% of its limit
+
+Which check are you doing first? Comment 1, 2 or 3.
+
+Follow for one blueprint a day.
+
+#credit #creditscore #newyeargoals #2027goals #creditbuilding #personalfinance #financialliteracy
+
+## Thu Dec 31: Book Credit Architecture Guide (video 14)
+
+Build credit on purpose 🏗️
+
+Most credit advice is too basic to help or too good to be true. I wrote a guide that's neither.
+
+The Complete Credit Architecture Guide covers personal and business credit, disputing errors, old debt, and which quick fixes to run from. 84 pages, 15 chapters, with letters and worksheets you can copy.
+
+Search "Gabriel Forehand" on Amazon.
+
+What are you building in 2027?
+
+Educational content, not legal or financial advice. Results vary.
+
+#credit #creditbuilding #businesscredit #creditscore #smallbusiness #personalfinance #newbook
+
+## Fri Jan 1: Autopay Robot (video 08)
+
+35% of your score runs on this robot 🤖
+
+Payment history is 35% of a FICO Score. It's the biggest piece.
+
+A payment that's 30 days late can be reported and hurt your score. Autopay for the minimum is your backup. Then pay extra yourself.
+
+Keep enough in the account it pulls from.
+
+Is your autopay on? Go check, then come back and comment "done".
+
+#credit #autopay #paymenthistory #creditscore #creditbuilding #moneytips #financialliteracy
+
+## Sat Jan 2: Domino 500 Cushion (video 07)
+
+One flat tire. Watch the chain. 🛞
+
+Flat tire. Card swipe. Interest. Missed bill. Late fee. Score drop.
+
+A small cushion can stop it at the first domino. $500 is a solid first goal:
+
+$10 a week gets you there in about a year
+$20 a week, about 6 months
+
+Start the transfer today, even if it's $5.
+
+What was your last surprise bill?
+
+#emergencyfund #savingmoney #credit #creditscore #budgeting #personalfinance #financialliteracy
+
+## Sun Jan 3: Book Exit Atlas (video 12)
+
+Dreaming of moving abroad? 🌍
+
+There are more ways to do it than most people think, and some are much easier than others.
+
+Exit Atlas: The Field Guide to Global Relocation ranks seven routes from easiest to hardest, including ancestry, remote work, retirement and investment. It's a quick 39-page read.
+
+Search "Gabriel Forehand" on Amazon. Paperback and Kindle.
+
+Which country is on your list? Comment it.
+
+General information, not legal, tax or immigration advice. Rules change, so verify with official sources.
+
+#movingabroad #expatlife #digitalnomad #secondpassport #relocation #travel #newbook
+
+## Mon Jan 4: You Dont Need 850 (video 09)
+
+You don't need 850 ⛰️
+
+On the FICO scale, 740 is already "Very Good":
+
+580 to 669: Fair
+670 to 739: Good
+740 to 799: Very Good
+800 to 850: Exceptional
+
+Lenders set their own cutoffs, but you don't need a perfect score to qualify for strong offers.
+
+Which camp are you climbing to next?
+
+#credit #creditscore #fico #creditgoals #creditbuilding #personalfinance #financialliteracy
+
+## Tue Jan 5: Payday Shark (video 06)
+
+Borrow $100. Pay a $15 fee. Cheap, right? 🦈
+
+On a two-week payday loan, $15 per $100 works out to almost 400% APR, according to the CFPB.
+
+Before you borrow, try:
+
+1. Asking the company you owe for more time
+2. A small-dollar loan from a credit union
+3. A payment plan with the biller
+
+Send this to someone before payday.
+
+#paydayloans #apr #credit #debt #moneytips #personalfinance #financialliteracy
+
+## Wed Jan 6: Book American Citizenship (video 13)
+
+Green card to U.S. citizen? 🇺🇸
+
+Form N-400. Biometrics. Interview. Civics test. Oath.
+
+Your Path to American Citizenship covers every step in plain English, plus all 128 civics questions and answers. 36 pages.
+
+Search "Gabriel Forehand" on Amazon. Paperback and Kindle.
+
+Send this to someone with a green card.
+
+Independent study guide. Not affiliated with USCIS. Not legal advice.
+
+#uscitizenship #naturalization #citizenshiptest #civicstest #greencard #n400 #newbook
+
+## Thu Jan 7: Pay in 4 Juggler (video 05)
+
+3 easy payment plans? Watch. 🎪
+
+Three pay-in-4 plans = 12 due dates.
+
+Each one is small. Keeping track of all of them is the hard part, and a missed payment can mean a late fee or an overdraft.
+
+One rule that helps: finish a plan before you start another.
+
+How many are you juggling right now? Be honest.
+
+#bnpl #buynowpaylater #payin4 #credit #budgeting #moneytips #financialliteracy
