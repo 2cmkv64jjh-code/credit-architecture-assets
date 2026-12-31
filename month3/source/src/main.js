@@ -1,0 +1,10 @@
+import './style.css';
+import {race,payoff} from './race.js';
+import {doors} from './doors.js';
+import {press} from './press.js';
+import {town} from './town.js';
+import {avatars} from './avatars.js';
+import {SPECS} from './specs.js';
+const K={race,doors,press,town,avatars};
+window.boot=async id=>{await Promise.all(['400 80px "Titan One"','600 20px Inter','800 20px Inter','900 20px Inter'].map(f=>document.fonts.load(f)));await document.fonts.ready;const s=SPECS[id];const o=K[s.kind](s);window.__o=o;return{T:o.T,ev:o.ev}};
+window.seek=t=>{__o.seek(t);return 1};

@@ -1,0 +1,4 @@
+import {THREE,makeStage,buddy} from './engine.js';
+export function avatars(){const S=makeStage(['#000','#000'],{fov:26});S.s.background=null;S.r.setClearColor(0,0);document.body.style.background='transparent';
+ const C={blue:['#2F6BFF'],red:['#FF4B3A'],green:['#20C67A','#fff'],pink:['#FF6B9A'],purple:['#9b5cff','#20C67A'],orange:['#FF8A1F'],grey:['#7b8198',null],yellow:['#FFC21A','#2F6BFF']};const M=['happy','worry','shock','smug','dead'];const list=[];for(const c in C)for(const m of M)list.push([c,m]);let cur;
+ window.names=list.map(x=>x.join('_'));return{T:1,ev:[],seek(i){if(cur)S.s.remove(cur);const[c,m]=list[i];cur=buddy(C[c][0],{hat:C[c][1]===undefined?'#FFC21A':C[c][1]});cur.mood(m,.3);if(m==='smug')cur.look(.5,.1);cur.rotation.y=-.18;S.s.add(cur);S.cam.aspect=1080/1920;S.cam.position.set(0,.6,13.2);S.cam.lookAt(0,.12,0);S.render()}}}

@@ -1,0 +1,10 @@
+@import "@fontsource/titan-one/400.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/800.css";
+@import "@fontsource/inter/900.css";
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#111;position:relative;font-family:Inter,"Noto Color Emoji"}
+#gl,#ui{position:absolute;inset:0;width:1080px;height:1920px}#gl canvas{display:block}#ui>div{position:absolute}
+.head{left:70px;right:70px;top:225px;text-align:center;font:400 92px/1.04 "Titan One","Noto Color Emoji";color:#fff;letter-spacing:.3px;text-shadow:0 3px 0 #0005,0 6px 0 #0004,0 9px 0 #0003,0 14px 26px #0007,0 0 18px #0006}
+.head i{font-style:normal;color:#FFD23C}.head small{font-size:.58em;display:block;margin-top:16px;line-height:1.15}
+.foot{left:50%;transform:translateX(-50%);width:max-content;max-width:900px;background:#0d0f1ab8;padding:14px 34px 16px;border-radius:26px;top:1540px;text-align:center;font:600 25px/1.45 Inter;color:#fff!important}.foot b{font-weight:800;font-size:31px}
+.tag{font:400 46px/1 "Titan One";color:#16161d;background:#fff;padding:14px 22px 12px;border-radius:20px;box-shadow:0 7px 0 #0003;white-space:nowrap;left:0;top:0}

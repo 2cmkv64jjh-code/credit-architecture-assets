@@ -1,0 +1,22 @@
+{
+  "name": "w",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/anton": "^6.0.2",
+    "@fontsource/dm-mono": "^6.0.1",
+    "@fontsource/inter": "^6.0.2",
+    "@fontsource/lilita-one": "^6.0.0",
+    "@fontsource/rubik-mono-one": "^6.0.1",
+    "@fontsource/titan-one": "^6.0.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
