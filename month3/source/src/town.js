@@ -4,7 +4,7 @@ const pop=(w,t,a)=>{const k=seg(t,a,a+.4);show(w,k,`scale(${lerp(.8,1,back(k))})
 const base=(sc,top,side,w=8,d=6)=>{sc.add(box(w,.9,d,top,[0,-1.45,0],.3),box(w+.5,.7,d+.5,side,[0,-2.05,0],.3))};
 const V={
 groundhog(s,S,T){const sc=S.s,cam=S.cam;base(sc,mat('#f4f8ff',{roughness:.9}),'#8a5a36');
-  const R=rng(2);[[-3.5,-2.4],[3.1,-1.8],[-2.6,1.6]].forEach(([x,z],i)=>{sc.add(cyl(.15,.2,.7,'#7a4a2a',[x,-.7,z]));[0,1,2].forEach(j=>sc.add(cyl(.02,.95-j*.22,1.1,mat(j%2?'#ffffff':'#2a9a66'),[x,-.1+j*.62,z])))});
+  const R=rng(2);[[-3.5,-2.4],[3.1,-1.8],[-1.3,-2.5]].forEach(([x,z],i)=>{sc.add(cyl(.15,.2,.7,'#7a4a2a',[x,-.7,z]));[0,1,2].forEach(j=>sc.add(cyl(.02,.95-j*.22,1.1,mat(j%2?'#ffffff':'#2a9a66'),[x,-.1+j*.62,z])))});
   sc.add(mesh(new THREE.TorusGeometry(1.25,.42,16,40),mat('#6e4426',{roughness:.9}),[0,-.98,.3],[Math.PI/2,0,0]),cyl(1.2,1.2,.1,mat('#1d120b',{roughness:1,clearcoat:0}),[0,-.98,.3]));
   const g=buddy('#9a6438',{hat:null,r:1.05});[-1,1].forEach(k=>{const e=ball(.25,mat('#7d4e2a'),[k*.62,.78,0]);g.body.add(e)});g.body.add(box(.13,.2,.08,'#fff',[-.075,-.36,.95],.02),box(.13,.2,.08,'#fff',[.075,-.36,.95],.02),ball(.12,mat('#2a1a12'),[0,.0,.98]));const m=ball(.42,mat('#d9ae80'),[0,-.2,.68]);m.scale.z=.6;g.body.add(m);const hh=buddy('#fff');sc.add(g);
   const paper=box(1.9,2.5,.06,'#ffffff',[0,0,0],.03);const pg=G(paper);const a=label('STATEMENT',{w:1.6,h:.3,size:.26,fg:'#16161d'});a.position.set(0,.95,.05);const b=label('$3,000',{w:1.6,h:.6,size:.52,fg:'#FF3B30'});b.position.set(0,.4,.05);const c=label('MIN DUE\n$85',{w:1.6,h:.8,size:.32,fg:'#16161d'});c.position.set(0,-.5,.05);pg.add(a,b,c);sc.add(pg);
@@ -12,7 +12,7 @@ groundhog(s,S,T){const sc=S.s,cam=S.cam;base(sc,mat('#f4f8ff',{roughness:.9}),'#
   const flakes=[...Array(70)].map(()=>{const f=ball(.05+R()*.05,new THREE.MeshBasicMaterial({color:'#fff'}),[(R()-.5)*12,R()*12,(R()-.5)*8-1]);f.castShadow=false;f.v=.8+R();sc.add(f);return f});
   const w=whyCard(s.why);
   return{ev:[{t:.05,s:'whoosh'},{t:.5,s:'pop'},{t:2.2,s:'paper'},{t:3.6,s:'boing'},{t:5.2,s:'pop'},{t:6.6,s:'zip'},{t:7,s:'thunk'}],seek(t){
-    const up=lerp(.62,1,back(seg(t,.2,.8))),dn=eio(seg(t,6.6,7))-.42*back(seg(t,7.5,8));g.position.set(0,lerp(-2.2,.55,up)-dn*3,.3);g.mood(t<2.6?'happy':t<4?'shock':'worry',t);g.look(t<2.4?Math.sin(t*3):.75,t<2.4?0:-.2);if(t>3.4&&t<4)g.position.y+=Math.sin((t-3.4)/.6*Math.PI)*.8;
+    const up=lerp(.62,1,back(seg(t,.2,.8))),dn=eio(seg(t,6.6,7))-.45*back(seg(t,7.5,8));g.feet.forEach(f=>f.visible=t<6.75);g.position.set(0,lerp(-2.2,.55,up)-dn*2.35,.3);g.mood(t<2.6?'happy':t<4?'shock':'worry',t);g.look(t<2.4?Math.sin(t*3):.75,t<2.4?0:-.2);if(t>3.4&&t<4)g.position.y+=Math.sin((t-3.4)/.6*Math.PI)*.8;
     const k=back(seg(t,1.6,2.3));pg.position.set(lerp(7,2.45,k),1.0+Math.sin(t*3)*.05,1.2);pg.rotation.set(0,-.25,-.08+Math.sin(t*2)*.03);
     flakes.forEach(f=>{f.position.y-=0;const y=(f.userData.y??=f.position.y);f.position.y=((y-t*f.v)%12+12)%12-1.2});
     cam.position.set(Math.sin(t*.5)*1.2,3.2,lerp(28,26,eio(seg(t,0,4))));cam.lookAt(0,.7,0);pop(w,t,5.2)}}},
